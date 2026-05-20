@@ -1,0 +1,5 @@
+Model,Accuracy
+Mistral-7B (baseline),0.2
+Qwen2.5-3B (baseline),0.2
+Mistral-7B (finetuned),0.0
+Qwen2.5-3B (finetuned),0.2

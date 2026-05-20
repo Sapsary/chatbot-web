@@ -1,0 +1,3 @@
+Model,Simple_Acc,BLEU,ROUGE-1,ROUGE-2,ROUGE-L,F1
+Mistral-7B (finetuned),0.0,0.0,0.0,0.0,0.0,0.0
+Qwen2.5-3B (finetuned),0.104,6.77,0.0,0.0,0.0,0.253
